@@ -264,6 +264,6 @@ Backend API: http://localhost:8000
 ## Author
 * **Name:** Steni Angel S
 * **Email:** [steniangels@gmail.com](mailto:steniangels@gmail.com)
-* **Project Repository:** https://github.com/SteniAngel/smart-url-shortener
+* **Project Repository:** https://github.com/SteniAngel/ui-url-shortener
 
 
